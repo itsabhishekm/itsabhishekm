@@ -4,7 +4,7 @@ Heyy,
 
 Welcome to my space!
 
-I'm a **Data Engineer** with experience building and optimizing distributed data and AI workflows across the **finance and medical domains**.
+I'm a **AI Engineer** with experience building and optimizing distributed data and AI workflows across the **finance and medical domains**.
 
 ### What I Work On
 
